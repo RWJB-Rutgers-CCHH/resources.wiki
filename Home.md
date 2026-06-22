@@ -4,7 +4,7 @@ This is the internal wiki for the **Center for Climate, Health, and Healthcare (
 
 For more information about our team, research, and publications, visit the [CCHH website](https://ifh.rutgers.edu/center-for-climate-health-and-healthcare/).
 
-Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to [_contact name/email TBD_] or add it to the wiki yourself!
+Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to Parth Kharhar.
 
 ---
 
@@ -22,10 +22,6 @@ CCHH is a collaboration between Rutgers Health and RWJBarnabas Health, based wit
 |---|---|
 | CCHH Website | [ifh.rutgers.edu/cchh](https://ifh.rutgers.edu/center-for-climate-health-and-healthcare/) |
 | Rutgers IFH | [ifh.rutgers.edu](https://ifh.rutgers.edu/) |
-| GitHub Organization | _link TBD_ |
-| Shared Drive | _link TBD_ |
-| Slack / Teams | _link TBD_ |
-| HPC (Amarel) | [oarc.rutgers.edu/amarel](https://oarc.rutgers.edu/amarel/) |
 
 ---
 
