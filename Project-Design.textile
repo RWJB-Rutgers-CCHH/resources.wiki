@@ -1,0 +1,70 @@
+# Project Design
+
+_Guidance for scoping and designing a new research project at CCHH._
+
+---
+
+## Starting a New Project
+
+Most projects begin the same way. You identify a research question, raise it with your immediate supervisor or primary mentor early, and develop a short protocol before committing time to data work. The steps below outline the path from idea to an approved project.
+
+1. **Talk to your mentor first.** Bring the question to your supervisor before you scope it in detail. An early conversation confirms the question fits the center's portfolio, avoids duplicating ongoing work, and surfaces data constraints while they are still early to address.
+
+2. **Write a research protocol.** State the question, the rationale, the data source, a rough design, and the main feasibility risks. 
+
+---
+
+## Research Question Development
+
+A strong question is specific enough to design an analysis around and broad enough to matter. Two frameworks help structure it.
+
+**PECO** organizes the components of an environmental epidemiology question: Population, Exposure, Comparator, Outcome. A complete question names the exposure metric and averaging window, the comparator, the outcome and its source, and the population.
+
+**FINER** screens whether the question is worth pursuing: Feasible, Interesting, Novel, Ethical, Relevant. 
+
+Sharpen the framing with a few practical questions before you commit:
+
+- What is the exposure, at what metric, averaging window, and lag? (e.g., daily PM2.5 at ZIP level, 0 to 2 day lag)
+- Is the aim descriptive, associational, or causal? State this explicitly, since it drives the design and the language of the results.
+- What is the modifier? Drug, gene, comorbidity, SES, geography. Specify whether you expect modification on the additive or multiplicative scale.
+
+
+---
+
+## Research Proposal Template
+
+A proposal explains what you will investigate, why it matters, and how you will do it, usually in a few pages. Copy the structure below to start a new proposal.
+
+```markdown
+# [Project Title]
+
+PI / Trainee: [Name]
+Mentor / Supervisor: [Name]
+Date: [Date]
+
+## Introduction
+Introduce the topic and background. State the problem, your motivation, and the
+research question. Say how the new insight will contribute to the literature.
+
+## Literature Review
+The core of the proposal. Establish the current state of knowledge, the gap your
+project addresses, and the future direction it opens. Demonstrate familiarity
+with the key work on the topic.
+
+## Research Design (Methods)
+- Type of research and study design
+- Population and sampling
+- Data sources and access (DUA / IRB status)
+- Exposure and outcome definitions
+- Analytic methods, with justification
+- Timeline of milestones
+
+## Timeline
+[Quarter-by-quarter or month-by-month milestones]
+
+
+## References
+Nature or APA format. Manage with Zotero.
+```
+
+
