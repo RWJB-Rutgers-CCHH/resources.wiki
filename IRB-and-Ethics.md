@@ -1,17 +1,6 @@
-# IRB & Ethics
+# IRB
 
-_Guidance on human subjects research ethics and IRB procedures at Rutgers._
-
----
-
-## CITI Training (Required)
-
-All CCHH members working with human subjects data must complete CITI training before accessing data.
-
-1. Go to [citiprogram.org](https://www.citiprogram.org/)
-2. Affiliate with **Rutgers University**
-3. Complete the required modules for your role (ask your supervisor which apply)
-4. Upload your completion certificate to: _TBD (shared drive folder)_
+_Guidance on IRB procedures at Rutgers University._
 
 ---
 

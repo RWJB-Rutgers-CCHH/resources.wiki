@@ -1,22 +1,38 @@
 # Welcome to the CCHH Wiki
 
-This is the internal wiki for the **Center for Climate, Health, and Healthcare (CCHH)** at Rutgers University.
+This wiki serves as the central knowledge repository for the **Center for Climate, Health, and Healthcare (CCHH)** at Rutgers University.
 
-For more information about our team, research, and publications, visit the [CCHH website](https://ifh.rutgers.edu/center-for-climate-health-and-healthcare/).
+It is intended for faculty, staff, students, interns, and collaborators and contains documentation, resources, procedures, datasets, project information, and operational guidance used across the Center.
 
-Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to [_contact name/email TBD_] or add it to the wiki yourself!
+Whether you are onboarding to a new role, looking for a resource, or contributing to a project, this wiki should be your first step.
+
+For more information about our team, research, and publications, visit the [CCHH website](https://sites.rutgers.edu/center-for-climate-health-and-healthcare/).
+
+Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to [_climate-health@rutgers.edu_]
 
 ---
 
 ## Mission
 
-The Center for Climate, Health, and Healthcare is on a mission to improve the health and healthcare of people and communities in New Jersey, nationally, and globally by combatting the climate health crisis through research, education, and community-oriented climate action.
+The Center for Climate, Health, and Healthcare (CCHH) advances research, education, and community engagement at the intersection of climate change, public health, and healthcare systems.
 
-CCHH is a collaboration between Rutgers Health and RWJBarnabas Health, based within the Rutgers Institute for Health, Health Care Policy, and Aging Research.
+CCHH is a collaboration between Rutgers Health and RWJBarnabas Health and is housed within the Rutgers Institute for Health, Health Care Policy, and Aging Research (IFH)
+
+Learn more on the About CCHH Page
 
 ---
 
-## Quick Links
+## Start here
+
+New to the Center? Begin with these pages:
+
+- ## [About CCHH](About-CCHH)
+- [Team Members](About-CCHH#team-members)
+- ## [Onboarding, Norms & Offboarding](Onboarding)
+
+---
+
+## Frequently used links
 
 | Resource | Link |
 |---|---|
