@@ -4,11 +4,15 @@ This wiki serves as the central knowledge repository for the **Center for Climat
 
 It is intended for faculty, staff, students, interns, and collaborators and contains documentation, resources, procedures, datasets, project information, and operational guidance used across the Center.
 
+<<<<<<< HEAD
 Whether you are onboarding to a new role, looking for a resource, or contributing to a project, this wiki should be your first step.
 
 For more information about our team, research, and publications, visit the [CCHH website](https://sites.rutgers.edu/center-for-climate-health-and-healthcare/).
 
 Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to [_climate-health@rutgers.edu_]
+=======
+Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to Parth Kharhar.
+>>>>>>> f187f69252f610ef5c3a4e3d0112440685c5632f
 
 ---
 
@@ -38,10 +42,6 @@ New to the Center? Begin with these pages:
 |---|---|
 | CCHH Website | [ifh.rutgers.edu/cchh](https://ifh.rutgers.edu/center-for-climate-health-and-healthcare/) |
 | Rutgers IFH | [ifh.rutgers.edu](https://ifh.rutgers.edu/) |
-| GitHub Organization | _link TBD_ |
-| Shared Drive | _link TBD_ |
-| Slack / Teams | _link TBD_ |
-| HPC (Amarel) | [oarc.rutgers.edu/amarel](https://oarc.rutgers.edu/amarel/) |
 
 ---
 

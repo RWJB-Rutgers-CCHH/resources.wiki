@@ -5,7 +5,7 @@
 ## [About CCHH](About-CCHH)
 - [Team Members](About-CCHH#team-members)
 - [Mission & Research Priorities](About-CCHH#mission--research-priorities)
-- [Funding & Affiliations](About-CCHH#funding--affiliations)
+
 
 ---
 
