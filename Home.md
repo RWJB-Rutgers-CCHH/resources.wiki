@@ -2,13 +2,13 @@
 
 This wiki serves as the central knowledge repository for the **Center for Climate, Health, and Healthcare (CCHH)** at Rutgers University.
 
-It is intended for faculty, staff, students, interns, and collaborators and contains documentation, resources, procedures, datasets, project information, and operational guidance used across the Center.
+It is intended for faculty, staff, students, interns, and collaborators and contains documentation, resources, procedures, datasets, project information, and operational guidance used across the Center. 
 
 Whether you are onboarding to a new role, looking for a resource, or contributing to a project, this wiki should be your first step.
 
 For more information about our team, research, and publications, visit the [CCHH website](https://sites.rutgers.edu/center-for-climate-health-and-healthcare/).
 
-Use the sidebar to navigate to particular sections. If you can't find what you're looking for, please reach out to [_climate-health@rutgers.edu_]
+Use the sidebar to navigate to particular sections. If you can't find what you are looking for, please reach out to [_climate-health@rutgers.edu_]
 
 ---
 
@@ -36,8 +36,10 @@ New to the Center? Begin with these pages:
 
 | Resource | Link |
 |---|---|
-| CCHH Website | [ifh.rutgers.edu/cchh](https://ifh.rutgers.edu/center-for-climate-health-and-healthcare/) |
 | Rutgers IFH | [ifh.rutgers.edu](https://ifh.rutgers.edu/) |
+| Rutgers Center for Climate, Health, and Healthcare Website | [sites.rutgers.edu/center-for-climate-health-and-healthcare](https://sites.rutgers.edu/center-for-climate-health-and-healthcare/) |
+| Geospatial Data Hub Website | [sites.rutgers.edu/cchh-gsdh](https://sites.rutgers.edu/cchh-gsdh/) |
+
 
 ---
 

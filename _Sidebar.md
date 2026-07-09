@@ -6,7 +6,6 @@
 - [Team Members](About-CCHH#team-members)
 - [Mission & Research Priorities](About-CCHH#mission--research-priorities)
 
-
 ---
 
 ## [Onboarding, Norms & Offboarding](Onboarding)
@@ -50,22 +49,22 @@
 
 ---
 
-## [Publication & Dissemination](Publication-and-Dissemination)
+<!-- ## [Publication & Dissemination](Publication-and-Dissemination)
 - [Publishing Workflow](Publishing-Workflow)
 - [Authorship & Acknowledgments](Authorship-and-Acknowledgments)
 - [Journal Selection](Journal-Selection)
 - [Preprints](Preprints)
 - [Pre-Publication Checklist](Pre-Publication-Checklist)
 - [Press & Media](Press-and-Media)
-- [Community & Policy Outreach](Community-and-Policy-Outreach)
+- [Community & Policy Outreach](Community-and-Policy-Outreach) -->
 
 ---
 
-## [Computing & Infrastructure](Computing)
+<!-- ## [Computing & Infrastructure](Computing)
 - [OS Setup & Software](OS-Setup)
 - [VPN & Remote Access](VPN-and-Remote-Access)
 - [Shared Storage](Shared-Storage)
-- [Rutgers Amarel HPC](Rutgers-Amarel-HPC)
+- [Rutgers Amarel HPC](Rutgers-Amarel-HPC) -->
 
 ---
 

@@ -31,32 +31,18 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 ### Get Oriented
 - [ ] Read [About CCHH](About-CCHH)
 - [ ] Review [Expectations & Norms](Expectations-and-Norms)
-- [ ] Add yourself to the team roster: [_link TBD_]
-- [ ] Attend your first lab meeting (see [Lab Meetings](Lab-Meetings))
-
----
-
-## CCHH Team members
-
-| Need | Contact | Notes |
-|---|---|---|
-| HR / payroll questions | _TBD_ | |
-| IT / computing issues | _TBD_ | |
-| IRB questions | _TBD_ | |
-| Purchasing / reimbursement | _TBD_ | |
-| General lab questions | _TBD_ | Ask a senior member |
 
 ---
 
 ## Key Contacts at IFH
 
-| Need | Contact | Notes |
+| Need | Contact | Email |
 |---|---|---|
-| HR / payroll questions | _TBD_ | |
-| IT / computing issues | _TBD_ | |
-| IRB questions | _TBD_ | |
-| Purchasing / reimbursement | _TBD_ | |
-| General lab questions | _TBD_ | Ask a senior member |
+| HR / Quadir Bruce | _qbruce@ifh.rutgers.edu_ | |
+| IT / Jonathan Thompson | _jthompson@ifh.rutgers.edu_ | |
+| IT / Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ | |
+| Purchasing / reimbursement | Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ |
+| Communications | Nicole Swenarton | _TBD_ |
 
 ---
 
