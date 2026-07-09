@@ -22,12 +22,6 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 - [ ] GitHub — join the CCHH organization: [_link TBD_]
 - [ ] Send Bio and Photo - Nicole and Parth
 
-### People to Meet
-- [ ] Direct supervisor / PI
-- [ ] Lab coordinator / admin contact — [_TBD_]
-- [ ] IT contact — [_TBD_]
-- [ ] Colleagues on your project(s)
-
 ### Get Oriented
 - [ ] Read [About CCHH](About-CCHH)
 - [ ] Review [Expectations & Norms](Expectations-and-Norms)
@@ -38,11 +32,11 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 
 | Need | Contact | Email |
 |---|---|---|
-| HR / Quadir Bruce | _qbruce@ifh.rutgers.edu_ | |
-| IT / Jonathan Thompson | _jthompson@ifh.rutgers.edu_ | |
-| IT / Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ | |
-| Purchasing / reimbursement | Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ |
-| Communications | Nicole Swenarton | _TBD_ |
+| HR - Quadir Bruce | _qbruce@ifh.rutgers.edu_ | |
+| IT - Jonathan Thompson | _jthompson@ifh.rutgers.edu_ | |
+| IT - Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ | |
+| Purchasing / reimbursement - Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ | |
+| Communications - Nicole Swenarton | _nswenarton@ifh.rutgers.edu_ | |
 
 ---
 
