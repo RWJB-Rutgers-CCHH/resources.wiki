@@ -18,11 +18,9 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 ### Accounts & Access
 - [ ] Rutgers email set up
 - [ ] VPN access (see [Computing](Computing))
-- [ ] Slack / Teams added to CCHH workspace — ask [_TBD_]
-- [ ] Shared drive access (Google Drive / OneDrive / Box — _TBD which_)
+- [ ] Slack / Teams added to CCHH workspace — ask Annah
 - [ ] GitHub — join the CCHH organization: [_link TBD_]
-- [ ] Amarel HPC account (if needed — see [Rutgers Amarel HPC](Rutgers-Amarel-HPC))
-- [ ] IRB CITI training completed (see [IRB & Ethics](IRB-and-Ethics))
+- [ ] Send Bio and Photo - Nicole and Parth
 
 ### People to Meet
 - [ ] Direct supervisor / PI
@@ -38,7 +36,19 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 
 ---
 
-## Key Contacts & Who to Go to for What
+## CCHH Team members
+
+| Need | Contact | Notes |
+|---|---|---|
+| HR / payroll questions | _TBD_ | |
+| IT / computing issues | _TBD_ | |
+| IRB questions | _TBD_ | |
+| Purchasing / reimbursement | _TBD_ | |
+| General lab questions | _TBD_ | Ask a senior member |
+
+---
+
+## Key Contacts at IFH
 
 | Need | Contact | Notes |
 |---|---|---|
@@ -53,9 +63,6 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 ## Useful Links
 
 - [Rutgers NetID & password management](https://netid.rutgers.edu/)
-- [Rutgers VPN setup](https://soc.rutgers.edu/vpn/)
-- [Rutgers library access](https://www.libraries.rutgers.edu/)
-- CCHH shared drive: _link TBD_
 
 ---
 

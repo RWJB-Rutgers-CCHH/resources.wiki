@@ -11,8 +11,6 @@
 
 ## [Onboarding, Norms & Offboarding](Onboarding)
 - [Onboarding Checklist](Onboarding)
-- [Expectations & Norms](Expectations-and-Norms)
-- [Lab Meetings](Lab-Meetings)
 - [Offboarding](Offboarding)
 
 ---
