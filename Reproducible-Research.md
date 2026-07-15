@@ -4,12 +4,12 @@ Reproducibility is fundamental to scientific credibility. At CCHH, we aim for al
 
 ## Version Control with Git & GitHub
 
-All analysis code should live in a GitHub repository under the CCHH organization: 
+All analysis code should live in a GitHub repository under the [CCHH organization](https://github.com/RWJB-Rutgers-CCHH)
 
 **Basic workflow:**
-1. Create a new repo for each project. Please use the CCHH project template: []()
+1. Create a new repo for each project. Please use the CCHH project [template](https://github.com/RWJB-Rutgers-CCHH/project_template)
 2. Commit frequently with meaningful messages
-
+3. Document all cleaning and analytic code 
 
 ## Resources
 
