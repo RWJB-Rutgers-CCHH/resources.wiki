@@ -1,8 +1,6 @@
-# Figures Style Guide
-
 _Standards for producing clear, consistent, publication-ready figures at CCHH._
 
----
+
 
 ## General Rules
 
@@ -11,7 +9,6 @@ _Standards for producing clear, consistent, publication-ready figures at CCHH._
 - Use a consistent font across all figures in a paper
 - Caption should describe what the figure shows and define all abbreviations
 
----
 
 ## Color
 
@@ -37,15 +34,8 @@ import matplotlib.pyplot as plt
 plt.cm.viridis
 ```
 
-> ⚠️ Avoid red-green combinations — most common form of color blindness.
+Avoid red-green combinations — most common form of color blindness.
 
----
-
-## Fonts
-
-> 📝 **To fill in:** Preferred font family for figures (e.g., Arial, Helvetica, or journal-specific requirements). Minimum font size for readability.
-
----
 
 ## File Formats
 
@@ -55,32 +45,4 @@ plt.cm.viridis
 | Presentations | PNG (300 DPI) | Or PDF |
 | Web / interactive | SVG or PNG | |
 
----
 
-## R (`ggplot2`) Template
-
-> 📝 **To fill in:** A standard `ggplot2` theme used across CCHH figures. Share as a function in a shared package or script.
-
-```r
-# Example base theme — customize for CCHH
-theme_cchh <- function() {
-  theme_minimal(base_size = 12) +
-  theme(
-    panel.grid.minor = element_blank(),
-    axis.line = element_line(color = "black"),
-    legend.position = "bottom"
-  )
-}
-```
-
----
-
-## Maps
-
-See [Mapping & Geospatial Visualization](Mapping-and-Geospatial-Visualization) for map-specific guidance.
-
----
-
-## Journal-Specific Requirements
-
-> 📝 **To fill in:** Figure size, resolution, and format requirements for journals commonly targeted by CCHH (e.g., Environmental Health Perspectives, AJPH, NEJM, Lancet Planet Health).
