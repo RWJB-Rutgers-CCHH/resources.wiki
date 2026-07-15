@@ -26,7 +26,7 @@
 - [Data Sources](Exposure-Data)
 ---
 
-## [Visualization & Communication](Visualization-and-Communication)
+## Visualization & Communication
 - [Figures Style Guide](Figures-Style-Guide)
 - [Mapping & Geospatial Visualization](Mapping-and-Geospatial-Visualization)
 - [Interactive Tools & Dashboards](Interactive-Tools-and-Dashboards)
@@ -45,7 +45,7 @@
 
 <!-- --- -->
 
-<!-- ## [Computing & Infrastructure](Computing)
+<!-- ## Computing & Infrastructure
 - [OS Setup & Software](OS-Setup)
 - [VPN & Remote Access](VPN-and-Remote-Access)
 - [Shared Storage](Shared-Storage)
@@ -53,7 +53,7 @@
 
 ---
 
-## [Training & Professional Development](Training-and-Professional-Development)
+## Training & Professional Development
 - [Courses & Learning Resources](Courses-and-Learning-Resources)
 - [Conference Guidance](Conference-Guidance)
 - [Grant Writing Resources](Grant-Writing-Resources)
@@ -61,7 +61,7 @@
 
 ---
 
-## [Operational Resources](Operational-Resources)
+## Operational Resources
 - [Purchasing & Reimbursements](Operational-Resources#purchasing--reimbursements)
 - [Travel Booking & Policy](Operational-Resources#travel-booking--policy)
 - [HR Contacts](Operational-Resources#hr-contacts--forms)
