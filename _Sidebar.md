@@ -23,6 +23,7 @@
 ## Data Management
 - [Data Management](Data-Management)
 - [Data Sources](Exposure-Data)
+- [Synthetic data](Sythetic-Data)
 
 
 ## Visualization & Communication Resources
