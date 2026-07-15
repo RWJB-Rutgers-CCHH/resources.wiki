@@ -24,14 +24,6 @@
 ## Data Management
 - [Data Management](Data-Management)
 - [Data Sources](Exposure-Data)
-
----
-
-## [Methods & Analysis](Methods-and-Analysis)
-- [R Project Setup](R-Project-Setup)
-- [Python Project Setup](Python-Project-Setup)
-- [Rutgers Amarel HPC](Rutgers-Amarel-HPC)
-
 ---
 
 ## [Visualization & Communication](Visualization-and-Communication)
