@@ -1,12 +1,8 @@
-# Presentation Templates
-
 _Templates and guidance for presenting CCHH work._
 
----
 
 ## Available Templates
 
-> 📝 **To fill in:** Links to CCHH-branded PowerPoint / Google Slides / Quarto templates on the shared drive.
 
 | Template | Format | Use Case |
 |---|---|---|
@@ -14,13 +10,7 @@ _Templates and guidance for presenting CCHH work._
 | Conference poster | PowerPoint | Academic conferences |
 | Lab meeting slides | Google Slides | Internal updates |
 
----
 
-## Branding Guidelines
-
-> 📝 **To fill in:** CCHH logo usage, approved colors, fonts. Reference the [About CCHH](About-CCHH) branding section.
-
----
 
 ## Presentation Protocol
 
@@ -36,17 +26,8 @@ _Templates and guidance for presenting CCHH work._
 - Leave time for questions (plan ~1 min per slide as a rough guide)
 
 ### After
-- Upload final slides to the shared drive: _TBD_
+- Upload final slides to the shared drive
 - If recorded, upload recording link to the lab meeting notes
 
----
 
 ## Conference Posters
-
-> 📝 **To fill in:** Standard poster dimensions, preferred layout, how to request printing at Rutgers.
-
----
-
-## Acknowledging CCHH & Funders
-
-> 📝 **To fill in:** Standard acknowledgment text for presentations and papers. Which grants to acknowledge on which projects.
