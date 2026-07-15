@@ -23,7 +23,7 @@
 
 ## Data Management
 - [Data Management](Data-Management)
-- [Data Sources(Exposure-Data)
+- [Data Sources](Exposure-Data)
 
 ---
 
