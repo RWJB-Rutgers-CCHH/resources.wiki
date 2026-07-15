@@ -2,7 +2,6 @@
 
 _This page helps departing CCHH members wrap up their time at the center responsibly._
 
----
 
 ## Offboarding Checklist
 
@@ -24,13 +23,13 @@ _This page helps departing CCHH members wrap up their time at the center respons
 - [ ] Update any wiki pages you own or maintain
 - [ ] Document any institutional knowledge, passwords, or processes not yet in the wiki
 
----
+
 
 ## Staying in Touch
 
 > 📝 **To fill in:** How alumni stay connected (mailing list, LinkedIn group, etc.)
 
----
+
 
 ## Exit Interview
 
