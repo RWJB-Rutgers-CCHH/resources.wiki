@@ -3,7 +3,7 @@
 ---
 
 ## About CCHH
-- [Team Members](About-CCHH#team-members)
+- [Welcome to CCHH](About-CCHH)
 - [Mission & Research Priorities](About-CCHH#mission--research-priorities)
 
 ---
