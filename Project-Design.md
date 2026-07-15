@@ -1,4 +1,3 @@
-# Project Design
 Most projects begin the same way. You identify a research question, raise it with your immediate supervisor or primary mentor early, and develop a short protocol before committing time to data work. The steps below outline the path from idea to an approved project.
 
 ## Getting Started a New Project
