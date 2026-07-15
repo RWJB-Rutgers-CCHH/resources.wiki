@@ -27,12 +27,16 @@ CCHH is building a **Geospatial Data Core** offering affiliated researchers data
 
 ## Data Access & Governance
 
-Requesting a new dataset:
-1. Identify the data source and access requirements
-2. Determine if a DUA or IRB amendment is needed (see [IRB & Ethics](IRB-and-Ethics))
-3. Submit request to: _TBD_
+Getting access to data is the last step of onboarding to a project, not the first — complete these in order:
 
-> 📝 **To fill in:** Full data request process, who approves, typical timelines.
+1. **Submit a Project Initiation Form and complete the required data security training.** This applies to every new project, even one that reuses data you already have access to elsewhere. See [Starting a New Project & Getting Added to the IRB](IRB-and-Ethics#starting-a-new-project--getting-added-to-the-irb) for both steps.
+2. **Get added to the appropriate IRB protocol.** The CCHH admin team handles this once Step 1 is complete — see [IRB & Ethics](IRB-and-Ethics).
+3. **Request the specific dataset(s) you need.** 📝 *To fill in: who to contact (e.g., the Data Core / Geospatial Data Core lead), and typical turnaround time for data to be prepared.*
+4. **Get access to the compute/storage where the data will live:**
+   - Restricted-use data (CMS, state health data, PHI): 📝 *To fill in — likely a secure server or restricted Amarel project space; do not use general shared drives (see [Data Management](Data-Management#data-security--sensitive-data)).* For HPC access generally, see [Rutgers Amarel HPC](Rutgers-Amarel-HPC).
+   - Non-sensitive shared files: see [Shared Storage](Shared-Storage).
+
+> ⚠️ 📝 **To fill in:** Any data-use restrictions specific to CCHH's restricted datasets (e.g., geographic or device restrictions), and the consequence of violating them.
 
 ---
 
