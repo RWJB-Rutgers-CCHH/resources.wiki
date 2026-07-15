@@ -8,13 +8,13 @@
 
 ---
 
-## [Onboarding, Norms & Offboarding](Onboarding)
+## Onboarding
 - [Onboarding Checklist](Onboarding)
 - [Offboarding](Offboarding)
 
 ---
 
-## [Research](Research)
+## Project Management
 - [Project Design](Project-Design)
 - [IRB & Ethics](IRB-and-Ethics)
 - [Data Management](Data-Management)
@@ -24,7 +24,7 @@
 
 ---
 
-## [Data](Data)
+## Data Management
 - [Exposure Data](Exposure-Data)
 - [Health Outcomes Data](Health-Outcomes-Data)
 - [Healthcare Data](Healthcare-Data)
