@@ -16,10 +16,9 @@
 
 ## Project Management
 - [Project Design](Project-Design)
-- [IRB & Ethics](IRB-and-Ethics)
+- [IRB](IRB-and-Ethics)
 - [Data Management](Data-Management)
 - [Reproducible Research](Reproducible-Research)
-- [Document & File Naming](Document-Naming)
 - [Project Management Docs](Project-Management-Docs)
 
 ---
