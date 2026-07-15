@@ -1,5 +1,3 @@
-# Onboarding
-
 _Welcome to CCHH! This page will help you get set up in your first days and weeks._
 
 ## Before Your First Day
