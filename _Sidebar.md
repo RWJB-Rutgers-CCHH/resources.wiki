@@ -15,7 +15,7 @@
 
 ## Project Management
 - [Project Design](Project-Design)
-- [IRB](IRB-and-Ethics)
+- [Project Initiation & IRB](Project Initiation and IRB)
 - [Reproducible Research](Reproducible-Research)
 
 
