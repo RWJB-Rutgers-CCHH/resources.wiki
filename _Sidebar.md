@@ -23,12 +23,7 @@
 
 ## Data Management
 - [Data Management](Data-Management)
-- [Exposure Data](Exposure-Data)
-- [Health Outcomes Data](Health-Outcomes-Data)
-- [Healthcare Data](Healthcare-Data)
-- [Social & Equity Data](Social-and-Equity-Data)
-- [Geospatial Data](Geospatial-Data)
-- [NJ Data Sources](NJ-Data-Sources)
+- [Data Sources(Exposure-Data)
 
 ---
 
