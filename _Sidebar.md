@@ -15,7 +15,7 @@
 
 ## Project Management
 - [Project Design](Project-Design)
-- [Project Initiation & IRB](Project Initiation and IRB)
+- [Project Initiation & IRB](Project-Initiation-Form-&-IRB)
 - [Reproducible Research](Reproducible-Research)
 
 
