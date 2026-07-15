@@ -1,12 +1,11 @@
 ## [Home](Home)
 
----
 
 ## About CCHH
 - [Welcome to CCHH](About-CCHH)
 - [Mission & Research Priorities](About-CCHH#mission--research-priorities)
 
----
+
 
 ## Onboarding
 - [Onboarding Checklist](Onboarding)
