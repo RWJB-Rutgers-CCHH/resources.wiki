@@ -1,5 +1,3 @@
-# Offboarding
-
 _This page helps departing CCHH members wrap up their time at the center responsibly._
 
 
