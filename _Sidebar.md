@@ -25,9 +25,8 @@
 - [Data Sources](Exposure-Data)
 
 
-## Visualization & Communication
+## Visualization & Communication Resources
 - [Figures Style Guide](Figures-Style-Guide)
-- [Mapping & Geospatial Visualization](Mapping-and-Geospatial-Visualization)
 - [Interactive Tools & Dashboards](Interactive-Tools-and-Dashboards)
 - [Presentation Templates](Presentation-Templates)
 
