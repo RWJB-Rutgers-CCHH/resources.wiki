@@ -19,7 +19,6 @@
 - [IRB](IRB-and-Ethics)
 - [Data Management](Data-Management)
 - [Reproducible Research](Reproducible-Research)
-- [Project Management Docs](Project-Management-Docs)
 
 ---
 
