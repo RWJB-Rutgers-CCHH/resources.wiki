@@ -1,4 +1,4 @@
-# IRB
+# Project Initiation
 
 _Guidance on IRB procedures at Rutgers University._
 
@@ -12,8 +12,9 @@ Every new CCHH project — even if you already have data access from a prior pro
    - Supports project tracking and IRB/DUA compliance
    - Prevents two projects from overlapping with each other
 
-2. **CCHH admin team adds you to the IRB** — Once your project is approved and Steps 1–2 are complete, the CCHH admin team adds you to the appropriate IRB protocol. 📝 
+2. **CCHH admin team adds you to the IRB** — Once your project is approved and Steps 1–2 are complete, the CCHH admin team adds you to the appropriate IRB protocol. 
 
+# IRB
 Rutgers uses the **Institutional Review Board (IRB)** for oversight of human subjects research. New projects require and IRB application.
 
 - IRB portal: [orra.rutgers.edu](https://orra.rutgers.edu/)
