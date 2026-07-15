@@ -1,5 +1,3 @@
-# Exposure Data
-
 _Climate and environmental exposure datasets used at CCHH._
 
 
