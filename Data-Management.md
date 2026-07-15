@@ -28,8 +28,30 @@ project-name/
 
 ## File Naming Conventions
 
-See [Document & File Naming](Document-Naming) for the full guide.
 
+- Use **lowercase** and **hyphens** (no spaces, no underscores for most cases)
+- Be **descriptive but concise**
+- Include **dates** where version history matters: `YYYY-MM-DD` format
+- Never use: `final`, `final_v2`, `FINAL_USE_THIS` 😅
+
+## Folder Naming
+
+Use the same lowercase-hyphen convention:
+```
+01-raw-data/
+02-processed-data/
+03-analysis/
+04-figures/
+05-tables/
+```
+
+## Manuscript Drafts
+
+When collaborating on a manuscript:
+
+```
+[project]-manuscript-[YYYY-MM-DD]-[initials].[ext]
+```
 
 ## Data Documentation
 
