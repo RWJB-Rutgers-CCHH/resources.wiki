@@ -10,7 +10,7 @@ For more information about our team, research, and publications, visit the [CCHH
 
 Use the sidebar to navigate to particular sections. If you can't find what you are looking for, please reach out to [_climate-health@rutgers.edu_]
 
----
+
 
 ## Mission
 
@@ -20,17 +20,17 @@ CCHH is a collaboration between Rutgers Health and RWJBarnabas Health and is hou
 
 Learn more on the About CCHH Page
 
----
+
 
 ## Start here
 
 New to the Center? Begin with these pages:
 
-- ## [About CCHH](About-CCHH)
+- [About CCHH](About-CCHH)
 - [Team Members](About-CCHH#team-members)
-- ## [Onboarding, Norms & Offboarding](Onboarding)
+- [Onboarding, Norms & Offboarding](Onboarding)
 
----
+
 
 ## Frequently used links
 
@@ -41,13 +41,12 @@ New to the Center? Begin with these pages:
 | Geospatial Data Hub Website | [sites.rutgers.edu/cchh-gsdh](https://sites.rutgers.edu/cchh-gsdh/) |
 
 
----
 
 ## Have a question?
 
 Please check the wiki first! If the answer isn't here, ask a colleague and then **add the answer to the wiki** so the next person can find it.
 
----
+
 
 ## Contributing to this Wiki
 
