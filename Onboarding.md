@@ -2,16 +2,12 @@
 
 _Welcome to CCHH! This page will help you get set up in your first days and weeks._
 
----
-
 ## Before Your First Day
 
 - [ ] Confirm start date and supervisor with HR
 - [ ] Complete Rutgers new hire paperwork
 - [ ] Get your NetID activated — contact [_TBD_]
 - [ ] Request building access — contact [_TBD_]
-
----
 
 ## Week 1 Checklist
 
@@ -32,8 +28,6 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 - [ ] [CITI Training](https://research.rutgers.edu/faculty-staff/compliance/research-integrity/collaborative-institutional-training-initiative-citi)
 - [ ] [IRB Training](https://crs.research.rutgers.edu/Home/RenderPageTab/1?filter=qesCourseInstanceCategory&filterValue=IRBTraining)
 
----
-
 ## Key Contacts at IFH
 
 | Need | Contact | Email |
@@ -44,12 +38,7 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 | Purchasing / reimbursement - Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ | |
 | Communications - Nicole Swenarton | _nswenarton@ifh.rutgers.edu_ | |
 
----
-
 ## Useful Links
 
 - [Rutgers NetID & password management](https://netid.rutgers.edu/)
 
----
-
-> 📝 **To fill in:** Any CCHH-specific onboarding documents, welcome packets, or orientation slide decks.
