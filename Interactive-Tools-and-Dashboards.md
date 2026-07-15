@@ -1,8 +1,6 @@
-# Interactive Tools & Dashboards
-
 _Resources for building interactive visualizations and dashboards at CCHH._
 
----
+
 
 ## R Shiny
 
@@ -17,11 +15,6 @@ library(shiny)
 - [Official Shiny tutorials](https://shiny.posit.co/r/getstarted/)
 - [Mastering Shiny (free book)](https://mastering-shiny.org/)
 
-### Deploying Shiny Apps
-> 📝 **To fill in:** Where CCHH deploys Shiny apps (shinyapps.io, Rutgers server, etc.), credentials, and deployment steps.
-
----
-
 ## Python Dashboards
 
 | Tool | Notes |
@@ -30,7 +23,7 @@ library(shiny)
 | [Streamlit](https://streamlit.io/) | Fastest to prototype |
 | [Panel](https://panel.holoviz.org/) | Integrates with many plotting libraries |
 
----
+
 
 ## Interactive Maps
 
@@ -40,14 +33,3 @@ library(shiny)
 | `folium` | Python | Python wrapper for Leaflet.js |
 | Mapbox / Maplibre | JS | More customizable |
 
----
-
-## Embedding in Websites
-
-> 📝 **To fill in:** How to embed interactive tools in the CCHH website or reports.
-
----
-
-## Current CCHH Tools
-
-> 📝 **To fill in:** List of interactive tools built by CCHH, with links and brief descriptions.
