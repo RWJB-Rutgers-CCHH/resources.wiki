@@ -17,12 +17,12 @@
 ## Project Management
 - [Project Design](Project-Design)
 - [IRB](IRB-and-Ethics)
-- [Data Management](Data-Management)
 - [Reproducible Research](Reproducible-Research)
 
 ---
 
 ## Data Management
+- [Data Management](Data-Management)
 - [Exposure Data](Exposure-Data)
 - [Health Outcomes Data](Health-Outcomes-Data)
 - [Healthcare Data](Healthcare-Data)
