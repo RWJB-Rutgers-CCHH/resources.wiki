@@ -2,7 +2,6 @@
 
 _Climate and environmental exposure datasets used at CCHH._
 
----
 
 ## Temperature & Heat
 
@@ -13,7 +12,7 @@ _Climate and environmental exposure datasets used at CCHH._
 | ERA5 | ~30km global | 1940–present | [ECMWF](https://www.ecmwf.int/en/forecasts/datasets/reanalysis-datasets/era5) | Reanalysis |
 | _TBD_ | | | | |
 
----
+
 
 ## Air Quality & Pollution
 
@@ -24,26 +23,4 @@ _Climate and environmental exposure datasets used at CCHH._
 | Di et al. / Atmospheric Composition | PM2.5 | _TBD_ | Satellite-based estimates |
 | _TBD_ | | | |
 
----
 
-## Wildfire Smoke
-
-> 📝 **To fill in:** Datasets for wildfire smoke exposure (e.g., HMS Smoke, NOAA HMS, satellite-derived products).
-
----
-
-## Humidity & Heat Index
-
-> 📝 **To fill in:** Sources for humidity data, heat index or wet-bulb temperature products.
-
----
-
-## Extreme Weather Events
-
-> 📝 **To fill in:** NOAA Storm Events Database, hurricane tracks, flood event records.
-
----
-
-## Processing Notes
-
-> 📝 **To fill in:** Common processing steps (spatial interpolation, linkage to health geographies, temporal aggregation). Link to code examples in GitHub.
