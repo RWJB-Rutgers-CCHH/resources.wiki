@@ -11,19 +11,19 @@
 - [Onboarding Checklist](Onboarding)
 - [Offboarding](Offboarding)
 
----
+
 
 ## Project Management
 - [Project Design](Project-Design)
 - [IRB](IRB-and-Ethics)
 - [Reproducible Research](Reproducible-Research)
 
----
+
 
 ## Data Management
 - [Data Management](Data-Management)
 - [Data Sources](Exposure-Data)
----
+
 
 ## Visualization & Communication
 - [Figures Style Guide](Figures-Style-Guide)
@@ -50,7 +50,7 @@
 - [Shared Storage](Shared-Storage)
 - [Rutgers Amarel HPC](Rutgers-Amarel-HPC) -->
 
----
+
 
 ## Training & Professional Development
 - [Courses & Learning Resources](Courses-and-Learning-Resources)
@@ -58,7 +58,7 @@
 - [Grant Writing Resources](Grant-Writing-Resources)
 - [Mentorship & Career Development](Mentorship-and-Career-Development)
 
----
+
 
 ## Operational Resources
 - [Purchasing & Reimbursements](Operational-Resources#purchasing--reimbursements)
