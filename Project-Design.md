@@ -1,10 +1,7 @@
 # Project Design
-
-> Guidance for scoping and designing a new research project at CCHH.
-
 Most projects begin the same way. You identify a research question, raise it with your immediate supervisor or primary mentor early, and develop a short protocol before committing time to data work. The steps below outline the path from idea to an approved project.
 
-## Starting a New Project
+## Getting Started a New Project
 
 1. **Talk to your mentor first.** Bring the question to your supervisor before you scope it in detail. An early conversation confirms the question fits the center's portfolio, avoids duplicating ongoing work, and surfaces data constraints while they are still easy to address.
 2. **Write a research protocol.** State the question, the rationale, the data source, a rough design, and the main feasibility risks.
@@ -28,3 +25,4 @@ A strong question is specific enough to design an analysis around and broad enou
    - What is the exposure, at what metric, averaging window, and lag? (e.g., daily PM2.5 at ZIP level, 0 to 2 day lag)
    - Is the aim descriptive, associational, or causal? State this explicitly, since it drives the design and the language of the results.
    - What is the modifier? Drug, gene, comorbidity, SES, geography. Specify whether you expect modification on the additive or multiplicative scale.
+<pre><code></code></pre>
