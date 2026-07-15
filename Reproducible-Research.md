@@ -1,5 +1,3 @@
-# Reproducible Research
-
 _Standards for making CCHH research transparent, reproducible, and reusable._
 
 Reproducibility is fundamental to scientific credibility. At CCHH, we aim for all published analyses to be fully reproducible from raw data to final results. The goal is to keep all analysis projects at [one location](https://github.com/RWJB-Rutgers-CCHH) to encourage internal review, collaboration and reuse. It would also facilitate future data and code curations, migrations, and cross-referencing material and documentation.
