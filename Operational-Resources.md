@@ -1,27 +1,52 @@
-_Administrative and operational information for CCHH members._
+_Welcome to the CCHH Operational Resources page. This page contains information related to purchasing, reimbursements, travel, and other administrative processes._
 
-## Purchasing & Reimbursements
+# Purchasing & Reimbursements
 
-- Rutgers procurement system: _TBD_
-- Reimbursement form: _TBD_
-- Submit receipts within **30 days** of purchase (Rutgers policy)
-- Grant-funded purchases: confirm allowability with your grants administrator before purchasing
+## Reimbursements
 
+- Submit reimbursement requests through **Concur** (MyRutgers → Apps → Concur Travel & Expense).
+- Keep itemized receipts and supporting documentation (credit card statements may be required).
+- Meal reimbursements require attendee information.
+- Different reimbursement procedures apply for:
+  - Rutgers personnel
+  - Non-Rutgers personnel
+  - Travel reimbursements
+- Contact IFH Purchasing if you have questions regarding reimbursement requests.
 
-## Travel Booking & Policy
+## Purchasing Orders
 
-- Familiarize yourself withRutgers travel policy [finance.rutgers.edu/travel](https://finance.rutgers.edu/travel)
-- Submit a travel request via [Concur](https://procurementservices.rutgers.edu/travel-and-expense/concur-travel-and-expense)
-- Once approved, book travel via [Concur](https://procurementservices.rutgers.edu/travel-and-expense/concur-travel-and-expense)
-- Keep all receipts and expenses and once the trip is completed, fill out a reimbursement request via [Concur](https://procurementservices.rutgers.edu/travel-and-expense/concur-travel-and-expense)
+- Internal Rutgers purchases require an **Internal Purchasing Order (IPO)**.
+- Submit completed IPOs and project information to IFH Purchasing.
+- Follow up to confirm purchase order submission and vendor payment.
+- Purchasing Cards (PCard) should only be used for exceptional circumstances and coordinated through IFH Purchasing.
+- Vendors not already registered with Rutgers must be onboarded through **PaymentWorks** before payment can be processed.
 
+# Travel Booking & Policy
 
-## HR Contacts & Forms
+- Submit a **Travel Request** in Concur before booking transportation or lodging.
+- Estimate transportation, lodging, meals (per diem), registration fees, and other anticipated expenses.
+- Once approved, book travel through Concur.
+- Submit your expense report promptly after returning from travel.
+- Retain all receipts and supporting documentation for reimbursement.
 
-| Need | Contact | Link |
-|---|---|---|
-| Payroll / benefits questions | _TBD_ | |
-| Leave requests (vacation, sick, FMLA) | _TBD_ | |
-| Employee assistance program | _TBD_ | |
+# Gift Cards
 
+- Rutgers-approved vendors include **Giftogram** and **PerfectGift**.
+- Individual gift cards cannot exceed **$100**.
+- Submit the invoice and required questionnaire to IFH Purchasing before purchase.
+- Maintain records of gift card numbers, participant IDs, denominations, and purpose.
+- Complete the Gift Card Clearing Sheet when applicable.
 
+# Important Contacts
+
+| Need | Contact |
+|---|---|
+| IFH Purchasing | ifhpurchases@ifh.rutgers.edu |
+| Purchasing Support | Avi Darshan — adarshan@ifh.rutgers.edu |
+| Procurement Assistance | University Procurement Services Help Desk |
+
+# Useful Links
+
+- MyRutgers Portal → **Concur Travel & Expense**
+- Rutgers **PaymentWorks (Supplier Portal)**
+- University Procurement Services Help Desk
