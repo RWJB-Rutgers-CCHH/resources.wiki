@@ -3,6 +3,7 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 ## Before Your First Day
 
 - [ ] Confirm start date and supervisor with HR
+- [ ] Complete I-9 Form within 3 days of start date
 - [ ] Complete Rutgers new hire paperwork
 - [ ] Get your NetID activated — contact [_TBD_]
 - [ ] Request building access — contact [_TBD_]
@@ -17,6 +18,7 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 - [ ] Send Bio and Photo - Nicole and Parth
 
 ### Get Oriented
+- [ ] Attend the Orientation on your first day
 - [ ] Read [About CCHH](About-CCHH)
 - [ ] Review [Expectations & Norms](Expectations-and-Norms)
 
@@ -28,13 +30,13 @@ _Welcome to CCHH! This page will help you get set up in your first days and week
 
 ## Key Contacts at IFH
 
-| Need | Contact | Email |
-|---|---|---|
-| HR - Quadir Bruce | _qbruce@ifh.rutgers.edu_ | |
-| IT - Jonathan Thompson | _jthompson@ifh.rutgers.edu_ | |
-| IT - Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ | |
-| Purchasing / reimbursement - Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ | |
-| Communications - Nicole Swenarton | _nswenarton@ifh.rutgers.edu_ | |
+| Need | Email |
+|---|---|
+| HR - Quadir Bruce | _qbruce@ifh.rutgers.edu_ |
+| IT - Jonathan Thompson | _jthompson@ifh.rutgers.edu_ |
+| IT - Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ |
+| Purchasing / reimbursement - Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ |
+| Communications - Nicole Swenarton | _nswenarton@ifh.rutgers.edu_ |
 
 ## Useful Links
 
