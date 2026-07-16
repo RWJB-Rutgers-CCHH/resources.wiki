@@ -42,6 +42,7 @@ _Welcome to the CCHH Operational Resources page. This page contains information 
 | Need | Contact |
 |---|---|
 | IFH Purchasing | ifhpurchases@ifh.rutgers.edu |
+| HR Support | Quadir Bruce - qbruce@ifh.rutgers.edu|
 | Purchasing Support | Avi Darshan — adarshan@ifh.rutgers.edu |
 | CCHH Support for Operational Resources | Joselin Marroquin — joselin.marroquin@ifh.rutgers.edu |
 | Procurement Assistance | University Procurement Services Help Desk |
