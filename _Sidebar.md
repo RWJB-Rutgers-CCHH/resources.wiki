@@ -62,5 +62,4 @@
 
 ## Operational Resources
 - [Purchasing & Reimbursements](Operational-Resources#purchasing--reimbursements)
-- [HR Contacts](Operational-Resources#hr-contacts--forms)
 - [Editing the Wiki](Editing-the-Wiki)
