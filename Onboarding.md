@@ -1,52 +1,43 @@
-_Welcome to the CCHH Operational Resources page. This page contains information related to purchasing, reimbursements, travel, and other administrative processes._
+_Welcome to CCHH! This page will help you get set up in your first days and weeks._
 
-# Purchasing & Reimbursements
+## Before Your First Day
 
-## Reimbursements
+- [ ] Confirm start date and supervisor with HR
+- [ ] Complete I-9 Form within 3 days of start date
+- [ ] Complete Rutgers new hire paperwork
+- [ ] Get your NetID activated — contact [_TBD_]
+- [ ] Request building access — contact [_TBD_]
 
-- Submit reimbursement requests through **Concur** (MyRutgers → Apps → Concur Travel & Expense).
-- Keep itemized receipts and supporting documentation (credit card statements may be required).
-- Meal reimbursements require attendee information.
-- Different reimbursement procedures apply for:
-  - Rutgers personnel
-  - Non-Rutgers personnel
-  - Travel reimbursements
-- Contact IFH Purchasing if you have questions regarding reimbursement requests.
+## Week 1 Checklist
 
-## Purchasing Orders
+### Accounts & Access
+- [ ] Rutgers email set up
+- [ ] VPN access (see [Computing](Computing))
+- [ ] Slack / Teams added to CCHH workspace — ask Annah
+- [ ] GitHub — join the CCHH organization: [_link TBD_]
+- [ ] Send Bio and Photo - Nicole and Parth
 
-- Internal Rutgers purchases require an **Internal Purchasing Order (IPO)**.
-- Submit completed IPOs and project information to IFH Purchasing.
-- Follow up to confirm purchase order submission and vendor payment.
-- Purchasing Cards (PCard) should only be used for exceptional circumstances and coordinated through IFH Purchasing.
-- Vendors not already registered with Rutgers must be onboarded through **PaymentWorks** before payment can be processed.
+### Get Oriented
+- [ ] Attend the Orientation on your first day
+- [ ] Read [About CCHH](About-CCHH)
+- [ ] Review [Expectations & Norms](Expectations-and-Norms)
 
-# Travel Booking & Policy
+### Training Modules
+- [ ] [Conflict of Interest Training](https://ecoi.rutgers.edu/eCOI/sd/Rooms/DisplayPages/LayoutInitial?Container=com.webridge.entity.Entity[OID[0651A5CB6E25894D824DAFF5C6EF49E8)
+- [ ] [HIPAA Training](https://uec.rutgers.edu/training-2/)
+- [ ] [CITI Training](https://research.rutgers.edu/faculty-staff/compliance/research-integrity/collaborative-institutional-training-initiative-citi)
+- [ ] [IRB Training](https://crs.research.rutgers.edu/Home/RenderPageTab/1?filter=qesCourseInstanceCategory&filterValue=IRBTraining)
 
-- Submit a **Travel Request** in Concur before booking transportation or lodging.
-- Estimate transportation, lodging, meals (per diem), registration fees, and other anticipated expenses.
-- Once approved, book travel through Concur.
-- Submit your expense report promptly after returning from travel.
-- Retain all receipts and supporting documentation for reimbursement.
+## Key Contacts at IFH
 
-# Gift Cards
-
-- Rutgers-approved vendors include **Giftogram** and **PerfectGift**.
-- Individual gift cards cannot exceed **$100**.
-- Submit the invoice and required questionnaire to IFH Purchasing before purchase.
-- Maintain records of gift card numbers, participant IDs, denominations, and purpose.
-- Complete the Gift Card Clearing Sheet when applicable.
-
-# Important Contacts
-
-| Need | Contact |
+| Need | Email |
 |---|---|
-| IFH Purchasing | ifhpurchases@ifh.rutgers.edu |
-| Purchasing Support | Avi Darshan — adarshan@ifh.rutgers.edu |
-| Procurement Assistance | University Procurement Services Help Desk |
+| HR - Quadir Bruce | _qbruce@ifh.rutgers.edu_ |
+| IT - Jonathan Thompson | _jthompson@ifh.rutgers.edu_ |
+| IT - Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ |
+| Purchasing / reimbursement - Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ |
+| Communications - Nicole Swenarton | _nswenarton@ifh.rutgers.edu_ |
 
-# Useful Links
+## Useful Links
 
-- MyRutgers Portal → **Concur Travel & Expense**
-- Rutgers **PaymentWorks (Supplier Portal)**
-- University Procurement Services Help Desk
+- [Rutgers NetID & password management](https://netid.rutgers.edu/)
