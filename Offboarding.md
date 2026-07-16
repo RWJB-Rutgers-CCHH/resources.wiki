@@ -24,7 +24,7 @@ _This page helps departing CCHH members wrap up their time at the center respons
 
 ## Staying in Touch
 
-> 📝 **To fill in:** How alumni stay connected (mailing list, LinkedIn group, etc.)
+> 📝 **To fill in:** Fill the Stay Connected form to sign up for updates from [CCHH](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUQ0I2WE1GRjlTOFU0M01WMU5HTUFBMTdNSS4u)
 
 
 
