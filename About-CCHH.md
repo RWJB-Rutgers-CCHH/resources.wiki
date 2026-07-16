@@ -24,12 +24,12 @@ CCHH is committed to improving health and healthcare by addressing the challenge
 
 | Role | Name | Contact |
 |---|---|---|
-| Director | _Soko Setoguchi_ | _TBD_ |
-| Co-Director | _Glenn Miller_ | _TBD_ |
-| Deputy Director | _Wendy Purcell_ | _TBD_ |
-| Associate Director | _Annah Kuriakose_ | _TBD_ |
-| Geospatial Data Core Director | _Hari Iyer_ | _TBD_ |
-| _Other leadership_ | _TBD_ | _TBD_ |
+| Director | _Soko Setoguchi_ |
+| Co-Director | _Glenn Miller_ |
+| Deputy Director | _Wendy Purcell_ |
+| Associate Director | _Annah Kuriakose_ |
+| Geospatial Data Hub Director | _Hari Iyer_ |
+| _Other leadership_ | _TBD_ |
 
 
 ## Team Members
