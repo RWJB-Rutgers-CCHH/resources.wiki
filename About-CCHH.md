@@ -22,8 +22,8 @@ CCHH is committed to improving health and healthcare by addressing the challenge
 
 ## Leadership & Directors
 
-| Role | Name | Contact |
-|---|---|---|
+| Role | Name |
+|---|---|
 | Director | _Soko Setoguchi_ |
 | Co-Director | _Glenn Miller_ |
 | Deputy Director | _Wendy Purcell_ |
