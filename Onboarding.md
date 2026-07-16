@@ -1,44 +1,52 @@
-_Welcome to CCHH! This page will help you get set up in your first days and weeks._
+_Welcome to the CCHH Operational Resources page. This page contains information related to purchasing, reimbursements, travel, and other administrative processes._
 
-## Before Your First Day
+# Purchasing & Reimbursements
 
-- [ ] Confirm start date and supervisor with HR
-- [ ] Complete I-9 Form within 3 days of start date
-- [ ] Complete Rutgers new hire paperwork
-- [ ] Get your NetID activated — contact [_TBD_]
-- [ ] Request building access — contact [_TBD_]
+## Reimbursements
 
-## Week 1 Checklist
+- Submit reimbursement requests through **Concur** (MyRutgers → Apps → Concur Travel & Expense).
+- Keep itemized receipts and supporting documentation (credit card statements may be required).
+- Meal reimbursements require attendee information.
+- Different reimbursement procedures apply for:
+  - Rutgers personnel
+  - Non-Rutgers personnel
+  - Travel reimbursements
+- Contact IFH Purchasing if you have questions regarding reimbursement requests.
 
-### Accounts & Access
-- [ ] Rutgers email set up
-- [ ] VPN access (see [Computing](Computing))
-- [ ] Slack / Teams added to CCHH workspace — ask Annah
-- [ ] GitHub — join the CCHH organization: [_link TBD_]
-- [ ] Send Bio and Photo - Nicole and Parth
+## Purchasing Orders
 
-### Get Oriented
-- [ ] Attend the Orientation on your first day
-- [ ] Read [About CCHH](About-CCHH)
-- [ ] Review [Expectations & Norms](Expectations-and-Norms)
+- Internal Rutgers purchases require an **Internal Purchasing Order (IPO)**.
+- Submit completed IPOs and project information to IFH Purchasing.
+- Follow up to confirm purchase order submission and vendor payment.
+- Purchasing Cards (PCard) should only be used for exceptional circumstances and coordinated through IFH Purchasing.
+- Vendors not already registered with Rutgers must be onboarded through **PaymentWorks** before payment can be processed.
 
-### Training Modules
-- [ ] [Conflict of Interest Training](https://ecoi.rutgers.edu/eCOI/sd/Rooms/DisplayPages/LayoutInitial?Container=com.webridge.entity.Entity[OID[0651A5CB6E25894D824DAFF5C6EF49E8)
-- [ ] [HIPAA Training](https://uec.rutgers.edu/training-2/)
-- [ ] [CITI Training](https://research.rutgers.edu/faculty-staff/compliance/research-integrity/collaborative-institutional-training-initiative-citi)
-- [ ] [IRB Training](https://crs.research.rutgers.edu/Home/RenderPageTab/1?filter=qesCourseInstanceCategory&filterValue=IRBTraining)
+# Travel Booking & Policy
 
-## Key Contacts at IFH
+- Submit a **Travel Request** in Concur before booking transportation or lodging.
+- Estimate transportation, lodging, meals (per diem), registration fees, and other anticipated expenses.
+- Once approved, book travel through Concur.
+- Submit your expense report promptly after returning from travel.
+- Retain all receipts and supporting documentation for reimbursement.
 
-| Need | Email |
+# Gift Cards
+
+- Rutgers-approved vendors include **Giftogram** and **PerfectGift**.
+- Individual gift cards cannot exceed **$100**.
+- Submit the invoice and required questionnaire to IFH Purchasing before purchase.
+- Maintain records of gift card numbers, participant IDs, denominations, and purpose.
+- Complete the Gift Card Clearing Sheet when applicable.
+
+# Important Contacts
+
+| Need | Contact |
 |---|---|
-| HR - Quadir Bruce | _qbruce@ifh.rutgers.edu_ |
-| IT - Jonathan Thompson | _jthompson@ifh.rutgers.edu_ |
-| IT - Dinesh Mendhe | _dmendhe@ifh.rutgers.edu_ |
-| Purchasing / reimbursement - Joselin Marroquin | _joselin.marroquin@ifh.rutgers.edu_ |
-| Communications - Nicole Swenarton | _nswenarton@ifh.rutgers.edu_ |
+| IFH Purchasing | ifhpurchases@ifh.rutgers.edu |
+| Purchasing Support | Avi Darshan — adarshan@ifh.rutgers.edu |
+| Procurement Assistance | University Procurement Services Help Desk |
 
-## Useful Links
+# Useful Links
 
-- [Rutgers NetID & password management](https://netid.rutgers.edu/)
-
+- MyRutgers Portal → **Concur Travel & Expense**
+- Rutgers **PaymentWorks (Supplier Portal)**
+- University Procurement Services Help Desk
