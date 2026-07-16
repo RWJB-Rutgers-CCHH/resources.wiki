@@ -62,6 +62,5 @@
 
 ## Operational Resources
 - [Purchasing & Reimbursements](Operational-Resources#purchasing--reimbursements)
-- [Travel Booking & Policy](Operational-Resources#travel-booking--policy)
 - [HR Contacts](Operational-Resources#hr-contacts--forms)
 - [Editing the Wiki](Editing-the-Wiki)
