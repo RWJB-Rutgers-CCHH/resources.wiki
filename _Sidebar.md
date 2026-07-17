@@ -7,9 +7,9 @@
 
 
 
-## Onboarding
-- [Onboarding Checklist](Onboarding)
-- [Offboarding](Offboarding)
+## Research Onboarding
+- [Research Onboarding Checklist](Onboarding)
+- [Research Offboarding](Offboarding)
 
 
 
