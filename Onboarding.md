@@ -11,6 +11,7 @@ Before completing the form, please have the following information available:
 - GitHub Username (if applicable)
 - Name of Principal Investigator (PI) or Mentor
 - eRA Commons ID
+- ORCID
 
 # Accounts & Access
 
@@ -31,10 +32,3 @@ Complete the required Rutgers training modules as applicable to your role:
 - [HIPAA Training](https://uec.rutgers.edu/training-2/)
 - [CITI Training](https://research.rutgers.edu/faculty-staff/compliance/research-integrity/collaborative-institutional-training-initiative-citi)
 - [IRB Training](https://crs.research.rutgers.edu/Complete/SelfRegistrationForm/51767/1/1?isProfileFilledOut=False&formName=SelfRegistrationForm)
-
-# Helpful Resources
-
-- Operational Resources
-- Computing
-- GitHub Organization
-- Research Offboarding
