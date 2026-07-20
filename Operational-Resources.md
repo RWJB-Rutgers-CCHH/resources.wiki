@@ -1,4 +1,4 @@
-_Welcome to the CCHH Operational Resources page. This page contains information related to purchasing, reimbursements, travel, and other administrative processes._
+_Welcome to the CCHH Operational Resources page. This page contains information related to purchasing, reimbursements, travel, and other administrative processes. Joselin Marroquin serves as the primary point of contact for CCHH operational requests. Please review the documentation requirements below before reaching out to help ensure your request can be processed efficiently._
 
 # Purchasing & Reimbursements
 
