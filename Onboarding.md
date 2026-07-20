@@ -4,16 +4,14 @@ _Welcome to the CCHH Research Onboarding page. This page provides the resources,
 
 Please complete the Research Onboarding Form before your start date.
 
-> **Research Onboarding Form:** *[Onboarding Form](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUM1FDSFFWRkZCRzJaQTZJS0VLSzNVQVpNTi4u)*
+> **Research Onboarding Form:** *[Link](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUM1FDSFFWRkZCRzJaQTZJS0VLSzNVQVpNTi4u)*
 
 Before completing the form, please have the following information available:
 
-- Full Name
-- Email Address
 - GitHub Username (if applicable)
-- Job Role
-- Department
-- Principal Investigator (PI) or Mentor
+- Name of the Principal Investigator (PI) or Mentor
+- eRA Commons ID
+- ORCID
 
 # Accounts & Access
 
