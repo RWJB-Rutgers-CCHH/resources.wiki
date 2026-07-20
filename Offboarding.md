@@ -1,33 +1,30 @@
-_This page helps departing CCHH members wrap up their time at the center responsibly._
+_Welcome to the CCHH Research Offboarding page. This page provides the forms and resources for faculty, staff, students, interns, and other research personnel departing CCHH._
 
+# Research Offboarding Form
 
-## Offboarding Checklist
+Please complete the Research Offboarding Form prior to your departure.
 
-### Before Your Last Day
-- [ ] Notify supervisor and HR of departure date
-- [ ] Transfer all project files to shared drive — see [Data Management](Data-Management)
-- [ ] Document status of active projects (use [Project Management Docs](Project-Management-Docs) template)
-- [ ] Hand off any ongoing responsibilities to a colleague and communicate it with the supervisor
-- [ ] Archive or push all code to the CCHH GitHub org
-- [ ] Delete or transfer personal files from shared systems
-- [ ] Return any equipment (keys, badge, hardware)
+> **Research Offboarding Form:** *[Link](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUMVpGMFEyWlI5SEhVRTM1SE1ZS0kySzdXUC4u)*
 
-### Accounts
-- [ ] Remove yourself from any accounts where you were the sole owner
-- [ ] Transfer admin rights where applicable
-- [ ] Notify IT to revoke access: [_TBD_]
+# Knowledge Transfer
+
+Before departing, please ensure that any relevant research resources are shared with your supervisor or team, including:
+
+- Project documentation
+- GitHub repositories or code (if applicable)
+- Active project status
+- Research files stored on shared drives
+- Any documentation that should be added or updated in the CCHH GitHub Wiki
+
+# Stay Connected
+
+Although you're leaving CCHH, we'd love to stay in touch.
+
+> 📝 **To fill in:** Fill the Stay Connected form to sign up for updates from [CCHH](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUQ0I2WE1GRjlTOFU0M01WMU5HTUFBMTdNSS4u)
 
 ### Knowledge Transfer
 - [ ] Update any wiki pages you own or maintain
 - [ ] Document any institutional knowledge, passwords, or processes not yet in the wiki
 
 
-## Staying in Touch
 
-> 📝 **To fill in:** Fill the Stay Connected form to sign up for updates from [CCHH](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUQ0I2WE1GRjlTOFU0M01WMU5HTUFBMTdNSS4u)
-
-
-
-## Exit Interview
-
-> 📝 **To fill in:** Whether CCHH conducts exit interviews and who coordinates them.
