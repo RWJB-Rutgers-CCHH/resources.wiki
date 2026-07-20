@@ -22,9 +22,6 @@ Although you're leaving CCHH, we'd love to stay in touch.
 
 > 📝 **To fill in:** Fill the Stay Connected form to sign up for updates from [CCHH](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUQ0I2WE1GRjlTOFU0M01WMU5HTUFBMTdNSS4u)
 
-### Knowledge Transfer
-- [ ] Update any wiki pages you own or maintain
-- [ ] Document any institutional knowledge, passwords, or processes not yet in the wiki
 
 
 
