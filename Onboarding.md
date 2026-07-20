@@ -4,7 +4,7 @@ _Welcome to the CCHH Research Onboarding page. This page provides the resources,
 
 Please complete the Research Onboarding Form before your start date.
 
-> **Research Onboarding Form:** *(https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUM1FDSFFWRkZCRzJaQTZJS0VLSzNVQVpNTi4u)*
+> **Research Onboarding Form:** *[Onboarding Form](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUM1FDSFFWRkZCRzJaQTZJS0VLSzNVQVpNTi4u)*
 
 Before completing the form, please have the following information available:
 
