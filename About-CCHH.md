@@ -29,6 +29,7 @@ CCHH is committed to improving health and healthcare by addressing the challenge
 | Deputy Director | _Wendy Purcell_ |
 | Associate Director | _Annah Kuriakose_ |
 | Geospatial Data Hub Director | _Hari Iyer_ |
+| Director of Analytics Hub | _Poonam Gandhi_ |
 
 
 ## Team Members
