@@ -2,7 +2,7 @@ _Welcome to the CCHH Operational Resources page. This page contains information 
 
 ## Reimbursements
 
-Before contacting for reimbursements, please have the following documentation ready:
+Before contacting for reimbursements related support, please have the following:
 
 - Itemized receipt(s).
 - Credit card statement showing your name, last four digits of the card, and matching transaction.
@@ -15,7 +15,7 @@ Before contacting for reimbursements, please have the following documentation re
 
 ## Purchasing
 
-Before contacting for purchasing, please have:
+Before contacting for purchasing related support, please have the following:
 
 ### For Purchase Orders (PO)
 - Vendor name.
@@ -32,9 +32,9 @@ Before contacting for purchasing, please have:
 
 ## Travel
 
-### Travel Booking
+Before contacting for travel-related support, please have the following:
 
-Before contacting Joselin, please have:
+### Travel Booking
 
 - Travel dates.
 - Destination.
@@ -43,8 +43,6 @@ Before contacting Joselin, please have:
 - Project number.
 
 ### Travel Reimbursements
-
-Before contacting Joselin, please have:
 
 - Itemized receipt(s).
 - Credit card statement.
