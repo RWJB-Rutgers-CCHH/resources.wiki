@@ -32,7 +32,7 @@ Before contacting for purchasing related support, please have the following:
 
 ## Travel
 
-Before contacting for travel-related support, please have the following:
+Before contacting for travel related support, please have the following:
 
 ### Travel Booking
 
