@@ -52,9 +52,3 @@ Before contacting Joselin, please have:
 - Mileage/route documentation (if applicable).
 - Conference agenda (if applicable).
 - Project number.
-
-# Useful Links
-
-- MyRutgers Portal → **Concur Travel & Expense**
-- Rutgers **PaymentWorks (Supplier Portal)**
-- University Procurement Services Help Desk
