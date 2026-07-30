@@ -20,7 +20,7 @@ Before departing, please ensure that any relevant research resources are shared 
 
 Contact Form for staying connected to CCHH
 
-> **Contact Form:** [Link](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUQ0I2WE1GRjlTOFU0M01WMU5HTUFBMTdNSS4u)
+> **Contact Form Link:** [Link](https://forms.office.com/Pages/ResponsePage.aspx?id=IystuTVNcEST_2mspmMv_lCPFlZhGbRIoTdjPndZJJVUQ0I2WE1GRjlTOFU0M01WMU5HTUFBMTdNSS4u)
 
 # Helpful Resources
 
