@@ -11,7 +11,7 @@ The synthetic data reproduce the *structure* of the real data (file layout, file
 ## What the synthetic data are
 
 - Files that mirror the real data's folder structure, file names, and column schema.
-- Simulated values only. No real people, no real records, no PHI.
+- Simulated values only.
 - Correct variable **types**, plausible **ranges**, and valid **category levels** for each field.
 
 ## What the synthetic data are not
